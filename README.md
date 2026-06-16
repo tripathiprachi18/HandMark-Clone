@@ -1,36 +1,189 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Handmark E-Commerce Platform
 
-## Getting Started
+A modern, responsive e-commerce storefront built using **Next.js 15**, **TypeScript**, **Tailwind CSS**, and **Swiper.js**. This project was developed as part of a frontend development assignment with a focus on reusable architecture, responsive design, performance, and scalable component-driven development.
 
-First, run the development server:
+---
+
+## Project Overview
+
+This application recreates a premium handicraft and artisan marketplace experience inspired by the Handmark platform.
+
+The primary goal was to build a clean, maintainable, and production-ready frontend while following modern React and Next.js best practices.
+
+---
+
+## Key Features
+
+### Responsive User Experience
+
+* Fully responsive design across Mobile, Tablet, and Desktop devices
+* Adaptive navigation and layouts
+* Optimized image rendering using Next.js Image component
+
+### Home Page Sections
+
+* Hero Banner Slider
+* Category Navigation
+* Mega Menu Navigation
+* State Collection Showcase
+* Featured Collections
+* Apparel Exclusive
+* Handmark Exclusive
+* Jewellery Exclusive
+* Trending Products
+* New Arrivals
+* Best Deals
+* Shop By Occasion
+* Trust & Benefits Section
+* Multi-column Footer
+
+### Navigation System
+
+* Responsive Header
+* Search Bar with Category Selection
+* Wishlist & Cart Actions
+* Mobile Drawer Navigation
+* Desktop Mega Menu
+
+### Reusable Architecture
+
+* Reusable Card Components
+* Shared Section Components
+* Centralized Data Management
+* Scalable Folder Structure
+
+---
+
+## Tech Stack
+
+### Frontend
+
+* Next.js 15 (App Router)
+* React 19
+* TypeScript
+
+### Styling
+
+* Tailwind CSS
+* Responsive Design Principles
+
+### UI Libraries
+
+* Lucide React
+* React Icons
+* Swiper.js
+
+### Optimization
+
+* Next.js Image Optimization
+* Component Reusability
+* Responsive Rendering
+
+---
+
+## Project Structure
+
+```bash
+src/
+│
+├── app/
+│   ├── layout.tsx
+│   └── page.tsx
+│
+├── components/
+│   ├── common/
+│   │   ├── CategoryCard.tsx
+│   │   ├── ProductCard.tsx
+│   │   ├── SectionTitle.tsx
+│   │   └── StateCard.tsx
+│   │
+│   ├── home/
+│   │   ├── HeroSection.tsx
+│   │   ├── CategoriesSection.tsx
+│   │   ├── StateCollection.tsx
+│   │   ├── FeaturedCollections.tsx
+│   │   ├── ApparelExclusive.tsx
+│   │   ├── ArtisanExclusive.tsx
+│   │   ├── JewelleryExclusive.tsx
+│   │   ├── TrendingProducts.tsx
+│   │   ├── NewArrivals.tsx
+│   │   ├── BestDeals.tsx
+│   │   ├── OccasionSection.tsx
+│   │   └── TrustSection.tsx
+│   │
+│   └── layout/
+│       ├── Header.tsx
+│       ├── Navbar.tsx
+│       └── Footer.tsx
+│
+├── data/
+│
+├── public/
+│
+└── types/
+```
+
+---
+
+## Development Setup
+
+Clone the repository and install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Application will be available at:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Design & Development Considerations
 
-To learn more about Next.js, take a look at the following resources:
+* Component-driven architecture for scalability
+* Separation of concerns through dedicated data and UI layers
+* Mobile-first responsive implementation
+* Reusable sections to minimize duplication
+* Consistent design system and spacing
+* Optimized performance using Next.js features
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Future Enhancements
 
-## Deploy on Vercel
+* Authentication & User Accounts
+* Shopping Cart Functionality
+* Product Details Page
+* Wishlist Management
+* API Integration
+* Payment Gateway Integration
+* Product Filtering & Search
+* State Management using Redux Toolkit
+* Backend Integration
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Author
+
+**Prachi Tripathi**
+
+Frontend Developer
+
+Built as part of a Frontend Development Assignment to demonstrate expertise in:
+
+* React.js
+* Next.js
+* TypeScript
+* Tailwind CSS
+* Responsive Web Development
+* Component Architecture
+* Modern Frontend Engineering Practices

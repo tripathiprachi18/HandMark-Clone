@@ -9,8 +9,14 @@ import {
   ChevronDown,
   Menu,
 } from "lucide-react";
-
+import { useState } from "react";
+import { categories } from "@/data/categories";
 export default function Header() {
+
+const [showCategories, setShowCategories] = useState(false);
+const uniqueCategories = [
+  ...new Set(categories.map((category) => category.label))
+];
   return (
     <header className="bg-[#F8F3EA] border-b">
       <div className="max-w-[95vw] mx-auto py-4">
@@ -31,28 +37,46 @@ export default function Header() {
           </div>
 
           {/* SEARCH DESKTOP/TABLET */}
-          <div className="hidden md:flex flex-1">
-            <div className="flex items-center overflow-hidden rounded-full border-2 border-[#E8A640] bg-white w-full">
+<div className="hidden md:flex flex-1 relative">
+  <div className="flex items-center overflow-hidden rounded-full border-2 border-[#E8A640] bg-white w-full">
+    <input
+      type="text"
+      placeholder="Search..."
+      className="flex-1 px-5 py-4 outline-none text-sm"
+    />
 
-              <input
-                type="text"
-                placeholder="Search..."
-                className="flex-1 px-5 py-4 outline-none text-sm"
-              />
+    <button
+      onClick={() => setShowCategories((prev) => !prev)}
+      className="hidden lg:flex items-center gap-2 px-6 text-gray-600 border-l whitespace-nowrap"
+    >
+      <span>All Categories</span>
+      <ChevronDown
+        size={18}
+        className={`transition-transform ${
+          showCategories ? "rotate-180" : ""
+        }`}
+      />
+    </button>
 
-              {/* CATEGORY DROPDOWN */}
-              <button className="hidden lg:flex items-center gap-2 px-6 text-gray-600 border-l whitespace-nowrap">
-                <span>All Categories</span>
-                <ChevronDown size={18} />
-              </button>
+    <button className="bg-[#E8A640] h-[56px] w-[64px] flex items-center justify-center text-white">
+      <Search size={22} />
+    </button>
+  </div>
 
-              {/* SEARCH BUTTON */}
-              <button className="bg-[#E8A640] h-[56px] w-[64px] flex items-center justify-center text-white">
-                <Search size={22} />
-              </button>
-            </div>
-          </div>
-
+  {/* DROPDOWN */}
+{showCategories && (
+  <div className="absolute top-[70px] right-0 w-64 bg-white rounded-xl shadow-lg border z-50 py-3">
+    {uniqueCategories.map((name) => (
+      <button
+        key={name}
+        className="w-full text-left px-4 py-2 hover:bg-gray-100 text-sm"
+      >
+        {name}
+      </button>
+    ))}
+  </div>
+)}
+</div>
           {/* RIGHT SIDE */}
           <div className="flex items-center gap-3 md:gap-5">
 
